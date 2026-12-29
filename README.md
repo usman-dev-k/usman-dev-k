@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-<sub>Odoo Developer · Python Developer · Aspiring AI/ML Engineer</sub>
+<sub>Odoo ERP Developer · Python & PostgreSQL · AI-Assisted Workflows</sub>
 
 </div>
 
@@ -27,12 +27,15 @@
 
 ## About
 
-I build **Odoo systems, ERP automations, integrations, and reporting workflows** with a focus on turning business requirements into maintainable software.
+I build **reliable Odoo systems, ERP automations, integrations, and high-speed reporting workflows** with a focus on turning complex business operations into maintainable software.
 
 - **Education:** BS Computer Science, UMT Lahore — 2025
-- **Experience:** 2+ years working with Odoo development, ERP customization, and process automation
-- **Focus:** Odoo architecture, Python, PostgreSQL, reporting, APIs, automation, and AI-assisted workflows
-- **Exploring:** multi-tenant SaaS architecture and computer-vision integrations
+- **Experience:** 3+ years working across Odoo 13–19 on custom modules, integrations, migrations, and performance optimization
+- **Focus:** Odoo architecture, Python, PostgreSQL, financial reporting, payment & banking APIs, multi-tenant SaaS, and AI-assisted workflows
+- **Selected Production Results:**
+  - Cut a 100+ page Odoo 18 report from **2+ minute timeouts to under 2.5 seconds** (**99.8% fewer SQL queries**)
+  - Reconciled **3,037 products** for orphaned inventory valuation layers in live Odoo 17 with **zero physical stock drift**
+  - Migrated project analytics across **19,785 locked Odoo 19 journal lines** without breaking reconciliations
 
 > **Engineering principle:** understand the business workflow first; then design the data flow, security model, automation, and UI around it.
 
@@ -50,7 +53,7 @@ I build **Odoo systems, ERP automations, integrations, and reporting workflows**
 <img src="https://img.shields.io/badge/-Custom_Odoo_Modules-1a1a2e?style=flat-square&logo=odoo&logoColor=714B67"/><br/>
 <img src="https://img.shields.io/badge/-Multi--Company_%2F_Multi--Tenant-1a1a2e?style=flat-square"/><br/>
 <img src="https://img.shields.io/badge/-Accounting_%26_Financial_Reporting-1a1a2e?style=flat-square"/><br/>
-<img src="https://img.shields.io/badge/-Sales_→_Delivery_→_Invoicing-1a1a2e?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/-PostgreSQL_Performance_Tuning-1a1a2e?style=flat-square"/><br/>
 <img src="https://img.shields.io/badge/-QWeb_%2F_PDF_%2F_Excel_%2F_ZPL-1a1a2e?style=flat-square"/><br/>
 <img src="https://img.shields.io/badge/-POS_%26_Backend_UI-1a1a2e?style=flat-square"/>
 
@@ -61,12 +64,12 @@ I build **Odoo systems, ERP automations, integrations, and reporting workflows**
 
 ### 🤖 AI & Integrations
 
-<img src="https://img.shields.io/badge/-OpenAI_API-1a1a2e?style=flat-square&logo=openai&logoColor=412991"/><br/>
-<img src="https://img.shields.io/badge/-REST_API_Integrations-1a1a2e?style=flat-square"/><br/>
-<img src="https://img.shields.io/badge/-AI--Assisted_Workflows-1a1a2e?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/-Redsys_%2F_Bizum_Auto--Renewals-1a1a2e?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/-Yapily_PSD2_Open_Banking-1a1a2e?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/-OpenAI_API_%26_Tool_Calling-1a1a2e?style=flat-square&logo=openai&logoColor=412991"/><br/>
 <img src="https://img.shields.io/badge/-Computer_Vision_%2F_OCR-1a1a2e?style=flat-square"/><br/>
-<img src="https://img.shields.io/badge/-Workflow_Automation-1a1a2e?style=flat-square"/><br/>
-<img src="https://img.shields.io/badge/-Data--Driven_Dashboards-1a1a2e?style=flat-square"/>
+<img src="https://img.shields.io/badge/-ZKTeco_ADMS_%26_Barcode-1a1a2e?style=flat-square"/><br/>
+<img src="https://img.shields.io/badge/-FastAPI_%26_REST_APIs-1a1a2e?style=flat-square"/>
 
 </div>
 </td>
@@ -89,6 +92,7 @@ I build **Odoo systems, ERP automations, integrations, and reporting workflows**
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827"/>
 <img src="https://img.shields.io/badge/XML-111827?style=for-the-badge&logo=xml&logoColor=white"/>
 <br/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -104,54 +108,60 @@ I build **Odoo systems, ERP automations, integrations, and reporting workflows**
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 Odoo Multi-Tenant SaaS
+### 🏢 [Odoo 18 Multi-Tenant SaaS](https://github.com/usman-dev-k/Odoo-Multi-Tenant-SaaS)
 
-A multi-tenant Odoo setup with custom company branding, URL replacement, isolated tenant configuration, and a custom POS experience.
+Database-per-tenant SaaS CRM with automated plan/add-on provisioning, `ir.http` tenant security lockdown, custom KPI dashboard, Yapily live bank sync, and AI/OCR invoice drafting.
 
-<img src="https://img.shields.io/badge/-Architecture-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-SaaS-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Multi--Company-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-POS-333333?style=flat-square"/>
+<img src="https://img.shields.io/badge/-Odoo_18-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-SaaS-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-FastAPI-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-POS-333333?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 👁️ Smart Vision Assist
+### 💳 [Redsys & Bizum Payment Gateway](https://github.com/usman-dev-k/redsys)
 
-A computer-vision concept combining object detection, OCR, and text-to-speech for interpreting visual information.
+Odoo payment integration supporting card payments, Bizum, card tokenization, and OTP-free recurring subscription auto-renewals (MIT) via Redsys REST API.
+
+<img src="https://img.shields.io/badge/-Payments-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Tokenization-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-REST_API-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-HMAC_SHA256-333333?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ High-Speed Reporting & SQL Audits
+
+Re-engineered a multi-branch hospitality report from 5,000+ ORM queries (2+ min timeouts) to a single PostgreSQL query (**99.8% fewer queries**, `<2.5s`, **100+ page PDFs**).
+
+<img src="https://img.shields.io/badge/-PostgreSQL-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-QWeb_PDF-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Optimization-333333?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Financial Reporting & Safe Migrations
+
+Currency-split Trial Balance with drill-down, native `sale.report` credit-note & margin parity, **3,037-product** live valuation reconciliation, and **19,785-line** posted analytic migration.
+
+<img src="https://img.shields.io/badge/-Accounting-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-SQL_Views-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Data_Migration-333333?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ ERP Controls, Hardware & Reports
+
+Two-level credit limit protection, supplier price-increase approvals, ZKTeco biometric ADMS sync, dual-IMEI Barcode tracking, ZPL warehouse labels, and 20+ branded PDF/Excel templates.
+
+<img src="https://img.shields.io/badge/-Odoo_ORM-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-ZPL_%2F_PDF-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Automation-333333?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ [Smart Vision Assist](https://github.com/usman-dev-k/Smart-AI-Detection-Indoor-and-Outdoor-)
+
+Smart AI glasses concept combining real-time indoor/outdoor object detection, OCR, and text-to-speech for visual assistance.
 
 <img src="https://img.shields.io/badge/-Computer_Vision-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-OCR-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-YOLO-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-TTS-333333?style=flat-square"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ Process Automation System
-
-End-to-end Odoo workflow automation connecting sales orders, delivery validation, and invoicing.
-
-<img src="https://img.shields.io/badge/-Odoo_ORM-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Scheduled_Actions-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Automation-333333?style=flat-square"/>
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Financial Reporting Module
-
-Dynamic financial reporting inside Odoo with filtering and data-driven report generation.
-
-<img src="https://img.shields.io/badge/-Accounting-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-SQL-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-QWeb-333333?style=flat-square"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📄 Document Automation
-
-Automated generation of business documents and reports from Odoo data.
-
-<img src="https://img.shields.io/badge/-QWeb-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-PDF-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-Excel-333333?style=flat-square"/> <img src="https://img.shields.io/badge/-ZPL-333333?style=flat-square"/>
-
-</td>
-<td width="50%" valign="top">
 
 </td>
 </tr>
@@ -304,4 +314,3 @@ User workflow
 <img src="https://komarev.com/ghpvc/?username=usman-dev-k&style=flat-square&color=0ea5e9&label=Profile+Views" alt="Profile views"/>
 
 </div>
-</document_content>
